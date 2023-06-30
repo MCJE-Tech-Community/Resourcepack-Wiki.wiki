@@ -1,2 +1,15 @@
-# Minecraft Resourcepack Wiki JP
-Minecraftに用意されたリソースパックについてのwikiです。
+# Minecraft JE Resourcepack Wiki
+　ここでは、Minecraft Java Editionでのリソパに関する技術的なネタの紹介や解説を(できる範囲で)していこうと思います。Minecraftでゲームや配布マップを作ったりするときによく使う技術をメインに扱っていく予定です。
+
+(なんかいい感じのリソパっぽいGIFをここに貼る予定)
+
+
+## 🎨 リソパメモ
+
+### 1. 🧹 (なんかいい感じにジャンル分け)
+　説明
+   1. [記事タイトル](記事リンク)
+
+## 🚪 外部記事
+
+## 🙇 参考
