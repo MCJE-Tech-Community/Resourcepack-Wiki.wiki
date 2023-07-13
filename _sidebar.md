@@ -21,5 +21,5 @@
 　これらの技術を用いて作る物の例。
 
 ## 🛠️ ツール
-### 🪑BlockBench
+### 20.🪑BlockBench
 　BlockBenchの使い方や便利な機能など。
