@@ -6,6 +6,10 @@
 ## 🚪 外部記事・参考
 　外部の関連する記事や参考になる記事の一覧です。
 
+### リソパ関連解説記事
+- [みどりくま通信](https://gb.huedpaw.com/blog/) : みどりくま氏が書くブログ。シェーダーの解説などが載っている。
+- [Minecraft Shader Wiki](https://github.com/McTsts/Minecraft-Shaders-Wiki) : 海外のシェーダーwiki。主にCore Shaderの変数や関数についての解説がされている。
+
 ### Tech Shares
 - [Datapack Wiki](https://github.com/MCJE-Tech-Shares/Datapack-Wiki) : ここと同じように、データパックに関する紹介や解説を行うwikiです。
 
